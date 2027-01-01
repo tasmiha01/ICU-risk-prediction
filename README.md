@@ -60,7 +60,7 @@ Model the measurements as a sequence, for example with a transformer. This is mo
 
 1. Download `set-a.zip` and `Outcomes-a.txt` from [PhysioNet](https://physionet.org/content/challenge-2012/1.0.0/) and unzip `set-a.zip` in this folder. The data are not included in this repository.
 2. Run `pip install -r requirements.txt`.
-3. Open `icu_risk_prediction.ipynb` and run all cells.
+3. Open `icu_risk_prediction_clean.ipynb` and run all cells.
 
 ## Data and acknowledgements
 
