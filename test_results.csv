@@ -1,0 +1,3 @@
+Model,AUROC,AUROC 95% CI,AUPRC,AUPRC 95% CI
+Random forest (selected),0.874,0.842 to 0.902,0.549,0.455 to 0.644
+Logistic regression (baseline),0.863,0.830 to 0.896,0.509,0.419 to 0.619
